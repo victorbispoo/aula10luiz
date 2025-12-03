@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Cinzel", serif;
+    background-image: url("../images/arena-noite.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+}
+
+/* container */
+.portal-container {
+    padding: 40px 20px;
+    background: rgba(0, 0, 0, 0.55);
+    max-width: 700px;
+    margin: 60px auto;
+    border-radius: 16px;
+    backdrop-filter: blur(4px);
+}
+
+/* escudo */
+.escudo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+/* input e botão */
+form input {
+    width: 80%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #bbb;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #ffffff;
+}
+
+button {
+    margin-top: 18px;
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #000;
+    color: #fff;
+    transition: 0.3s;
+    border: 2px solid #fff;
+}
+
+button:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* resposta */
+#forestResponse {
+    margin-top: 25px;
+    font-size: 22px;
+    min-height: 60px;
+}
+
+/* animação */
+@keyframes glow {
+    0% { text-shadow: 0 0 5px #fff; }
+    50% { text-shadow: 0 0 15px #e60000; }
+    100% { text-shadow: 0 0 5px #fff; }
+}
+
+.awakened {
+    animation: glow 1.2s ease-in-out infinite;
+}
